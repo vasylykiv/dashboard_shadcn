@@ -1,6 +1,6 @@
 # Admin Dashboard
 
-This is the frontend of Dashboard application built with Next.js and Shadcn.
+This is the frontend of Dashboard application build with Next.js and Shadcn.
 
 Practiced using Shadcn components, added interactive charts, a sidebar, changed theme colors. Added a separate page for tracking all orders and a user page.
 
